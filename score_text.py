@@ -2,17 +2,17 @@ import numpy as np
 import streamlit as st
 import pandas as pd
 
-st.write(''' # Predicción de la calificación ''')
+st.write(''' # PREDICCION DE LA CALIFICACION ''')
 st.image("images.jpeg", caption="calificacion de una persona.")
 
 st.header('Datos personales')
 
 def user_input_features():
   # Entrada
-  Horas = st.number_input('Horas estudiadas:', min_value=0, max_value=20, value = 0)
-  Descanso = st.number_input('Horas de sueño:',  min_value=0, max_value=14, value = 0)
-  Asistencia = st.number_input('Porcentaje de asistencias:', min_value=0, max_value=100, value = 0)
-  Previa = st.number_input('Calificación previa:', min_value=0, max_value=100, value = 0)
+  Horas = st.number_input('Horas-estudio:', min_value=0, max_value=20, value = 0)
+  Descanso = st.number_input('Horas-sueño:',  min_value=0, max_value=14, value = 0)
+  Asistencia = st.number_input('Porcentaje - asistencias:', min_value=0, max_value=100, value = 0)
+  Previa = st.number_input('Calificación - previa:', min_value=0, max_value=100, value = 0)
   
 
   user_input_data = {'hours_studied': Horas,
@@ -34,7 +34,7 @@ y = datos['exam_score']
 
 from sklearn.model_selection import train_test_split
 from sklearn.linear_model import LinearRegression
-X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.30, random_state=1615170)
+X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.30, random_state=01615173)
 LR = LinearRegression()
 LR.fit(X_train,y_train)
 
